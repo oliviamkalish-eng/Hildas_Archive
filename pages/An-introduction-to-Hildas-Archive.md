@@ -1,5 +1,5 @@
 ---
-title: About Hilda's Archive 
+title: An Introduction to Hilda's Archive
 layout: about
 permalink: /about.html
 # include CollectionBuilder info at bottom
