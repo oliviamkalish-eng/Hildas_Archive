@@ -7,10 +7,11 @@
 {%- assign items = site.data[site.metadata] | where_exp: 'item', 'item.date' -%}
 {
     "title": {
-        "media": {
-          "url": "{% include image/featured-image.html %}",
-          "caption": {{ featuredItem.title | jsonify }},
-          "credit": {{ site.title | jsonify }}
+       "media": {
+          "url": "{% if item.image_thumb %}{{ item.image_thumb | absolute_url }}{% elsif item.youtubeid %}{{ 'https://www.youtube.com/watch?v=' | append: item.youtubeid }}{% elsif item.vimeoid %}{{ 'https://vimeo.com/' | append: item.vimeoid }}{% elsif item.filename contains 'http' %}{{ item.filename }}{% else %}{{ item.filename | prepend: '/objects/' | absolute_url }}{% endif %}",
+          "caption": {{ item.title | jsonify }},
+          "link": "{{ '/item.html' | absolute_url | append: '?id=' | append: item.objectid }}",
+          "credit": "{{ site.title }}"
         },
         "text": {
           "headline": {{ site.title | append: ' Timeline' | jsonify }},
