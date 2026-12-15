@@ -11,7 +11,7 @@ credits: true
 
 # Hilda's Archive
 
-</div>
+</div> 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Hilda's Archive is composed of the papers, government documents, photos, and other ephemera from the life of Hilda Kalish and her close family and friends. A first-generation citizen of the United States, Hilda Kalish (Schmer) married Philip Kalish, another first-generation U.S. citizen, in 1949. Both Philip and Hilda were children of Russian Jewish immigrants: David Kalish and Margaret Kalish (Bornstein) and Hyman Schmer and Ida (Ides) Schmer (Rudko). This collection centers on Hilda's early life through her later life with Philip, spanning a period from 1903 to the 1990s, and counting. Geographically, the collection spans the couple's New York beginnings, and later migration to New Mexico, Colorado, and finally Missouri. Tracing the couple's social and economic shifts from the Bronx tenement housing where their parents initially settled, to the relative affluence of white middle-class status in the U.S, Hilda's archive is a rich micro-history of one Jewish family's immigration and resettlement story.
 
