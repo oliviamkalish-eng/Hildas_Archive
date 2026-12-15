@@ -8,7 +8,7 @@ credits: true
 # Look in _includes/feature for options to easily add features to the page
 ---
 
-{% include feature/jumbotron.html objectid="kalish_001" %}
+{% include feature/jumbotron.html objectid="kalish_020_thumb" %}
 
 {% include feature/nav-menu.html sections="About the Collection;About the About Page" %}
 
