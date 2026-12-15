@@ -24,8 +24,8 @@ This archive is maintained by one of Hilda's descendants, Olivia Kalish. Olivia 
 
 Descriptive metadata for the collection is available for download:
 
-- [Download the metadata CSV](/Hildas_Archive/assets/demo-metadata.csv)
-- [View the metadata file on GitHub](https://github.com/oliviamkalish-eng/Hildas_Archive/blob/main/assets/demo-metadata.csv)
+- [Download the metadata CSV](/Hildas_Archive/assets/data/demo-metadata.csv)
+- [View the metadata file on GitHub](https://github.com/oliviamkalish-eng/Hildas_Archive/blob/main/assets/data/demo-metadata.csv)
 
 ## Rights and access
 
