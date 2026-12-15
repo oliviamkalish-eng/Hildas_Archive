@@ -8,7 +8,7 @@ credits: true
 # Look in _includes/feature for options to easily add features to the page
 ---
 
-{% include feature/jumbotron.html objectid="kalish_020_thumb" %}
+{% include feature/jumbotron.html objectid="kalish_020" %}
 
 {% include feature/nav-menu.html sections="About the Collection;About the About Page" %}
 
@@ -31,12 +31,12 @@ Descriptive metadata for the collection is available here:
 
 ## Rights and access
 
-The collection is made available for research and educational use. Rights status varies by item; see the `rights` field in the metadata for each object. Materials held by the Estate of Hilda Kalish may require permission for publication. For access to physical originals, contact [okalish@iu.edu].
+The collection is made available for research and educational use. Rights status varies by item; see the `rights` field in the metadata for each object. Materials held by the Estate of Hilda Kalish may require permission for publication. For access to physical originals, contact okalish@iu.edu.
 
 
 ## Acknowledgments
 
-This project was made possible through the guidance of John Walsh at Indiana University. A special thanks to Rick Kalish, Andre Stevens-Thomas, Robert Kalish, and Chantel-Ayers Kalish for their ongoing support and sharing of knowledge about Kalish family history. 
+This project was made possible through the guidance of John Walsh at Indiana University. A special thanks to Rick Kalish, Andre Stevens-Thomas, Robert Kalish, and Chantel Ayers-Kalish for their ongoing support and answering questions about Kalish family history. 
 
 
 ## About the Collection
