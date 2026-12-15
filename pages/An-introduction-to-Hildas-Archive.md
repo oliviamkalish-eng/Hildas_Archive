@@ -32,7 +32,6 @@ credits: true
 
 ---
 
-## Notes
 
 [^1]: Shmuel Ettinger and Shmuel Spector, "Berdichev, Ukraine," Jewish Virtual Library, accessed December 1, 2026, https://jewishvirtuallibrary.org/berdichev.
 
