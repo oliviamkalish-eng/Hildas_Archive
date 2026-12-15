@@ -8,9 +8,9 @@ credits: true
 # Look in _includes/feature for options to easily add features to the page
 ---
 
-{% include feature/jumbotron.html objectid="kalish_020_thumb" %}
+{% include feature/jumbotron.html objectid="kalish_020" %}
 
-{% include feature/nav-menu.html sections="About the Collection" %}
+{% include feature/nav-menu.html sections="Who maintains this site;What's here;Metadata;Rights and access;Acknowledgments;About the Collection" %}
 
 # About Hilda's Archive
 
