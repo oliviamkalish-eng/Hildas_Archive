@@ -8,9 +8,36 @@ credits: true
 # Look in _includes/feature for options to easily add features to the page
 ---
 
-{% include feature/jumbotron.html objectid="kalish_001" %}
+{% include feature/jumbotron.html objectid="kalish_020_thumb" %}
 
 {% include feature/nav-menu.html sections="About the Collection;About the About Page" %}
+
+# About Hilda's Archive
+
+**Hilda's Archive** is a digital collection documenting the life of Hilda Kalish (Schmer) and her family, first-generation American children of Russian Jewish immigrants, through papers, government records, photographs, and ephemera spanning 1903 to the 1990s and beyond. The collection traces the family's migration from New York to New Mexico, Colorado, and Missouri, and their social and economic rise from Bronx tenement housing to middle-class professional life.
+
+## Who maintains this site
+
+This archive is maintained by one of Hilda's descendents, Olivia Kalish. Olivia is a researcher pursuing a dual masters degree in library science and art history at Indiana University, Bloomington. The physical materials are held by the Estate of Hilda Kalish and her surviving descendants. Questions, corrections, and access requests can be sent to [okalish@iu.edu] or opened as an issue on this repository.
+
+## What's here
+
+- **`objects/`** — digitized collection items (photographs, documents, clippings)
+- **`metadata/`** — descriptive records for each object, using Dublin Core and localized fields (Provenance, Creator's Maiden Name, Subject's Maiden Name)
+
+## Metadata
+
+Descriptive metadata for the collection is available here: 
+
+## Rights and access
+
+The collection is made available for research and educational use. Rights status varies by item; see the `rights` field in the metadata for each object. Materials held by the Estate of Hilda Kalish may require permission for publication. For access to physical originals, contact [okalish@iu.edu].
+
+
+## Acknowledgments
+
+This project was made possible through the guidance of John Walsh at Indiana University. A special thanks to Rick Kalish, Andre Stevens-Thomas, Robert Kalish, and Chantel-Ayers Kalish for their ongoing support and sharing of knowledge about Kalish family history. 
+
 
 ## About the Collection
 
@@ -18,8 +45,6 @@ This site is generated using [CollectionBuilder-GH](https://collectionbuilding.g
 
 - a CSV of collection metadata
 - a folder of JPG images or PDF documents
-
-The template repository features four objects from the University of Idaho Library's [Digital Collections](https://www.lib.uidaho.edu/digital). 
 
 For full details of creating your own collection site, visit [CollectionBuilder Documentation](https://collectionbuilder.github.io/cb-docs/)!
 
