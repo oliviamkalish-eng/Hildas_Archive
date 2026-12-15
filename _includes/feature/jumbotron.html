@@ -15,20 +15,35 @@
 
     Note: if using a YouTube item and an error image appears, the video may not have a "maxresdefault" image available. Replace "maxresdefault.jpg" in the code below with "hqdefault.jpg"
 
+    Updated: image_small and image_thumb are now used as fallbacks when filename is not an image
+    (e.g., PDF objects with thumbnails). Priority: youtubeid > image_small > image_thumb > filename.
+
 {%- endcomment -%}
 {% assign jumbo_div_id = "j-" | append: include.objectid | slugify | truncate: 12, "" %}
 {% assign jumboId = include.objectid | default: site.data.theme.featured-image %}
 {% if jumboId contains '/' %}
-{% assign jumboSrc = jumboId | relative_url %}
+  {% assign jumboSrc = jumboId | relative_url %}
 {% else %}
-{% assign jumboItem = site.data[site.metadata] | where: "objectid", jumboId | first %}
-{% if jumboItem.youtubeid %}
-{% assign jumboSrc = 'https://img.youtube.com/vi/' | append: jumboItem.youtubeid | append: '/maxresdefault.jpg' %}
-{% elsif jumboItem.filename contains '/' %}
-{% assign jumboSrc = jumboItem.filename | relative_url %}
-{% else %}
-{% assign jumboSrc = jumboItem.filename | prepend: '/objects/' | relative_url %}
-{%- endif -%}
+  {% assign jumboItem = site.data[site.metadata] | where: "objectid", jumboId | first %}
+  {% if jumboItem.youtubeid %}
+    {% assign jumboSrc = 'https://img.youtube.com/vi/' | append: jumboItem.youtubeid | append: '/maxresdefault.jpg' %}
+  {% elsif jumboItem.image_small and jumboItem.image_small != "" %}
+    {% if jumboItem.image_small contains '/' %}
+      {% assign jumboSrc = jumboItem.image_small | relative_url %}
+    {% else %}
+      {% assign jumboSrc = jumboItem.image_small | prepend: '/objects/' | relative_url %}
+    {% endif %}
+  {% elsif jumboItem.image_thumb and jumboItem.image_thumb != "" %}
+    {% if jumboItem.image_thumb contains '/' %}
+      {% assign jumboSrc = jumboItem.image_thumb | relative_url %}
+    {% else %}
+      {% assign jumboSrc = jumboItem.image_thumb | prepend: '/objects/' | relative_url %}
+    {% endif %}
+  {% elsif jumboItem.filename contains '/' %}
+    {% assign jumboSrc = jumboItem.filename | relative_url %}
+  {% else %}
+    {% assign jumboSrc = jumboItem.filename | prepend: '/objects/' | relative_url %}
+  {%- endif -%}
 {%- endif -%}
 
 <style>
